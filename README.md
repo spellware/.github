@@ -10,6 +10,7 @@ This repository holds the profile README shown on [our GitHub organisation page]
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Our code of conduct |
 | [`PRIVACY.md`](PRIVACY.md) and [`TERMS.md`](TERMS.md) | Our privacy policy and terms of service |
 | [`LICENSE.md`](LICENSE.md) | Our software licence |
+| [`FUNDING.yml`](FUNDING.yml) | The sponsor links shown on our repositories |
 
 ## About SpellWare
 
